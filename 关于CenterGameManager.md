@@ -8,9 +8,8 @@
 > 任何场景中任何脚本都可以使用CenterGameManager.instance来找到CGM
 
 # **CGM的目前功能**
-以下方法需在CenterGameManager.instance或已赋值的CenterGameManager变量后点出
-
-以下段落中所有m_CGM指的是CenterGameManager.instance
+以下方法需在CenterGameManager.instance或已赋值的CenterGameManager变量后点出  
+以下段落中所有m_CGM指的是CenterGameManager.instance  
 ## 1.场景控制器m_SceneLoader：
 ### 场景加载与切换：
 .m_SceneLoader.LoadSceneByString(string SceneName, int state)
