@@ -9,6 +9,7 @@
 
 # **CGM的目前功能**
 以下方法需在CenterGameManager.instance或已赋值的CenterGameManager变量后点出
+
 以下段落中所有m_CGM指的是CenterGameManager.instance
 ## 1.场景控制器m_SceneLoader：
 ### 场景加载与切换：
@@ -36,7 +37,8 @@ UI为UI预制件，Layer指加载在哪一层，0=base 1=front 2=confirm
 
 ## 3.存档与数据管理器m_SaveDataManager
 ### 读取ARG类参数
-> .m_SaveDataManager.参数名 即可读取，由于ARG参数都是静态参数，所以也可以不经过CGM直接通过SaveDataManager.参数名 进行读取
+.m_SaveDataManager.参数名 即可读取
+> 由于ARG参数都是静态参数，所以也可以不经过CGM直接通过SaveDataManager.参数名 进行读取
 
 ### 读取表格数据
 > 所谓表格这里指的是《第三方插件Data sheet Lab》里所支持的数据文件（在3rd Party文件夹下有详细的文档）
