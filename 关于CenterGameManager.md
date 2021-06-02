@@ -29,5 +29,8 @@ UI为UI预制件，Layer指加载在哪一层，0=base 1=front 2=confirm
 .m_UILoader.ClearAllUI(int layer)
 > 这里的layer增加了一种选项0=base 1=front 2=confirm 99=all
 
-
+## UI加载器的表哥CGM_SceneIniter
+放在这里一起介绍一下这位，CGM_SceneIniter,人如其名，用来加载一些场景刚创建时就需要被动态加载的物件、参数等
+目前可以用来加载UI，只需要把CGM_SceneIniter拖进场景里的任意位置，再在inspector中填写需要创建的UI，保存场景即可。该场景被加载时就会自动加载这些UI。
+好奇的你可能要问了，欸我为什么不直接把那些UI放在场景里嘞？那是因为UI目前是作为CGM的gameObject子类存在的，与CGM一起不可摧毁，独一无二，这样方便CGM对所有当前存在的UI有一个统一的控制权。
 
