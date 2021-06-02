@@ -36,15 +36,15 @@ UI为UI预制件，Layer指加载在哪一层，0=base 1=front 2=confirm
 
 ## 3.存档与数据管理器m_SaveDataManager
 ### 读取ARG类参数
-.m_SaveDataManager.参数名 即可读取，由于ARG参数都是静态参数，所以也可以不经过CGM直接通过SaveDataManager.参数名 进行读取
+> .m_SaveDataManager.参数名 即可读取，由于ARG参数都是静态参数，所以也可以不经过CGM直接通过SaveDataManager.参数名 进行读取
 
 ### 读取表格数据
-所谓表格这里指的是《第三方插件Data sheet Lab》里所支持的数据文件（在3rd Party文件夹下有详细的文档）
+> 所谓表格这里指的是《第三方插件Data sheet Lab》里所支持的数据文件（在3rd Party文件夹下有详细的文档）
 可以先做好表格后联系@培根卢卡 进行注册后方可进行读取
 读取方法将会是.m_SaveDataManager.表格名.(DataSheet插件所附带的强大方法们)
 
 ### 读写游戏存档
-所谓游戏存档，目前是使用《第三方插件Save Game》（在3rd Party文件夹下有详细的文档）
+> 所谓游戏存档，目前是使用《第三方插件Save Game》（在3rd Party文件夹下有详细的文档）
 如需要CGM提供读取存储某参数的功能，可以联系@培根卢卡 沟通后会有打包好的专用读写方法供使用
 这类方法一般表现为.m_SaveDataManager.SaveXXX(T1 V1,T2 V2); 之类的 :|
 
