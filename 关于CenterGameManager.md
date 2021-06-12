@@ -5,6 +5,7 @@
 > 在所有场景中的任何脚本所调用的CGM均为同一个
 
 它是一个单例
+> using CGM;
 > 任何场景中任何脚本都可以使用CenterGameManager.instance来找到CGM
 
 # **CGM的目前功能**
